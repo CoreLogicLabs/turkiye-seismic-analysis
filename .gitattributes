@@ -1,0 +1,7 @@
+# Keep GitHub's language stats focused on the pipeline code, not the notebook.
+notebooks/*.ipynb linguist-documentation
+
+# Normalize line endings for text sources.
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
