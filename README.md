@@ -1,5 +1,9 @@
 # Türkiye Seismic Activity — Exploratory Data Analysis
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://turkiye-seismic-analysis-fdbhnfcynlcrgi8p8kg7bp.streamlit.app/)
+
+**Live dashboard:** https://turkiye-seismic-analysis-fdbhnfcynlcrgi8p8kg7bp.streamlit.app/
+
 > **This project is a DESCRIPTIVE / EXPLORATORY analysis of recorded seismic
 > activity in Türkiye. It is NOT earthquake prediction.**
 >
@@ -149,7 +153,7 @@ context. Empty filter selections are handled gracefully.
 (both are small). This is simpler and more robust than rebuilding from the live APIs on each
 cold start.
 
-**Live dashboard:** _coming soon_ (Streamlit Community Cloud).
+**Live dashboard:** **[turkiye-seismic-analysis.streamlit.app](https://turkiye-seismic-analysis-fdbhnfcynlcrgi8p8kg7bp.streamlit.app/)** (Streamlit Community Cloud).
 
 ## Tech stack
 
